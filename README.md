@@ -3,17 +3,22 @@
 EFI Files for HP Z2 Mini G3 (Work in Progress)
 
 ## Specs:
-- HP Z2 Small Form Factor G4
-- BIOS: Q50 Ver. 01.07.00 04/28/2021
-- CPU: Intel® Core i9-9900K @ 3.60 GHz processor
-- GPU: Intel® UHD Graphics 630 (2 DisplayPorts)
-- Memory: 4 x 8GB Samsung DDR4-2667
-- Pri LAN: Asus XG-C100C 10GbE "AQC107" (en3) 
-- Sec LAN: Intel® I219-LM GbE (en0)
-- WLAN/BT: BCM94360NG 2.4&5G WiFi Bluetooth 4.0 (en1)
-- Audio: Conexant CX20632 5.1 HD Audio
-- Samsung PM871 Series 128GB SSD (macOS)
-- Crucial MX500 1TB SSD (vm's + stuff)
+- System Model	HP Z2 Mini G3 Workstation	
+- System Type	x64-based PC	
+- Processor	Intel(R) Core(TM) i7-7700 CPU @ 3.60GHz, 3601 Mhz, 4 Core(s), 8 Logical Processor(s)
+- iGPU: Intel(R) HD Graphics 630
+- eGPU: NVIDIA Quadro M620
+- PCIe: Intel(R) Xeon(R) E3 - 1200/1500 v5/6th Gen Intel(R) Core(TM) PCIe Controller (x16)
+- Wi-Fi: Intel(R) Dual Band Wireless-AC 8265
+- Ethernet: Intel(R) Ethernet Connection I219-LM
+- Audio: Realtek High Definition Audio
+- Audio: Intel(R) Display Audio
+- USB: Intel(R) USB 3.0 eXtensible Host Controller
+- BIOS Version/Date	HP N53 Ver. 01.91, 1/30/2024	
+- SMBIOS Version	2.7	
+- Embedded Controller Version	5.55	
+- BIOS Mode	UEFI	
+- Secure Boot State	Off
 
 ## Peripherals:
 - Dual HP EliteDisplay E272q
