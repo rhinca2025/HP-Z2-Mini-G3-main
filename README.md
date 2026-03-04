@@ -1,22 +1,6 @@
-![HP Z2 Small Form Factor](https://support.hp.com/doc-images/411/c06100891.jpg)
 
-# HP Z2 SFF G4
-I use this machine on a daily basis, its solid as a rock.
-Parallels for vm's, i.e. Win11x64 and Linux -its in a business enviroment windows domain/AD.
-Mostly run HP hardware in office with servers and stuff so beeing able use OpenCore to escape M$ is awsome and im a mac guy since wayback.
-Thinking about getting a Radeon WX4100 for some gpu performance, but we all know the gpu market a.t.m.
 
-Learn OpenCore, don't just copypasta EFI's, kexts, .plist files, pathces,
-when you find them on the wildweb. Open, read, put some brain's into it,
-learn something. You owe it to ALL creators, contributors before you.
-
-Both fun and frustrating at times, just like kids. =)
-
-**[Dont forget to unzip "unzip_me.zip" in EFI/OC/Resources]** or you wont have a nice gui at boot.
-
-USB Ports mapped and named in USBPorts.kext, check the .plist or just run Hackintool when in OS.
-There are 2 ports removed to keep below the magic limit, located at the back (2 black USB2.0)
-I wont bother doing a writeup for that here.
+EFI Files for HP Z2 Mini G3 (Work in Progress)
 
 ## Specs:
 - HP Z2 Small Form Factor G4
@@ -40,10 +24,10 @@ I wont bother doing a writeup for that here.
 - Sennheiser USB Headset (voip)
 
 ## Current OS
-- macOS Monterey 12.0.1 (Build 21A559)
+- TBD
 
 ## Bootloader
-- [OpenCore](https://dortania.github.io/OpenCore-Install-Guide/) 0.7.5
+- [OpenCore](https://dortania.github.io/OpenCore-Install-Guide/) 
 
 ## Awsome apps i use in all my hacks.
 - [Tiles](https://freemacsoft.net/tiles/)
